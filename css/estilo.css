@@ -1,0 +1,116 @@
+* {
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #a51616;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+main {
+  width: 80%;
+  margin: 20px auto;
+}
+
+h2 {
+  color: #a51616;
+  border-bottom: 1px solid #a51616;
+  padding-bottom: 5px;
+}
+
+form {
+  border: 1px solid #a51616;
+  padding: 20px;
+}
+
+fieldset {
+  border: 1px solid #a51616;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+legend {
+  color: #a51616;
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  color: #a51616;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #a51616;
+  border-radius: 3px;
+}
+
+.linha {
+  display: flex;
+    gap: 10px;
+}
+
+.linha div {
+  flex: 1;
+}
+
+.foto {
+  text-align: center;
+}
+
+.foto img {
+  width: 100px;
+  margin: 10px 0;
+}
+
+.foto button {
+  background-color: #a51616;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.botoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.cancelar {
+  background-color: #a51616;
+  color: white;
+}
+
+.enviar {
+  background-color: #28a745;
+  color: white;
+}
+
+footer {
+  background-color: #a51616;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
